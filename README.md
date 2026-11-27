@@ -4,7 +4,7 @@ A software factory you talk to. Tell Claude what should exist. A crew plans it, 
 
 ## Install (no terminal)
 
-1. Download **general-contractor-0.1.1-windows-x64.mcpb** from the [latest release](https://github.com/Ghostmacc/general-contractor-windows/releases/latest) and double-click it. The Claude app opens and asks to install it. Say yes.
+1. Download **general-contractor-0.1.2-windows-x64.mcpb** from the [latest release](https://github.com/Ghostmacc/general-contractor-windows/releases/latest) and double-click it. The Claude app opens and asks to install it. Say yes.
    - If nothing happens: open Claude, Settings, Extensions, and drag the file in.
    - If your Claude has no Extensions page: download the **.zip** instead, unzip it, open the folder and double-click **Install General Contractor**. Then quit Claude (right-click its icon by the clock, Quit) and open it again.
 2. In Claude, say: **Set up the General Contractor for OWNER/REPOSITORY**. Claude walks you through it: a short code to enter on GitHub, and one sign-in to ChatGPT in a browser window. Say "continue the setup" after each.
@@ -37,7 +37,8 @@ A pull request opened with Claude Ship (`/ship`) is picked up by itself: a model
 
 - On Linux, live: one prompt through the connector to a merged, verified pull request in under twelve minutes, with no person involved.
 - The Windows program, end to end under Wine (a Windows emulator): the installer, setup by conversation, the crew check, one prompt, merged and verified in five and a half minutes. That was version 0.1.0, with a Claude crew behind a bridge.
-- **Not yet on a Windows machine.** Not exercised: the Claude app's install dialog, the notification pop-ups, the sign-ins, and the Codex crew at work: Codex accepted the crew's command line on the build machine and then stopped at that account's usage limit. If a step fails, say "check the General Contractor": it shows what failed and Claude can correct it.
+- The ChatGPT crew that setup writes, on Linux with a stand-in for Codex (a program answering to Codex's command line that passed each prompt to another model, because the build account's Codex limit was reached): setup, the crew check, and one prompt to a merged, verified pull request in four minutes. That proves the setup and the path, not Codex's own models or sandbox.
+- **Not yet on a Windows machine.** Not exercised: the Claude app's install dialog, the notification pop-ups, the sign-ins, and Codex itself at work. If a step fails, say "check the General Contractor": it shows what failed and Claude can correct it.
 
 Git and the GitHub command line are inside the package, with their licences.
 
